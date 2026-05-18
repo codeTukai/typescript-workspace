@@ -3,6 +3,7 @@
 import './App.css'
 import { Card } from './component/Card.tsx';
 import { CardList } from './component/CardList.tsx';
+import Chai from './component/Chai.tsx';
 import { Counter } from './component/Counter.tsx';
 import { OrderBook } from './component/OrderBook.tsx';
 
@@ -36,6 +37,12 @@ function App() {
       console.log("order placed",order.name, order.books);
       
     }} />
+   </div>
+   <div>
+    <Chai 
+     title='books marque'
+     footer={<button>Order Now</button>}
+    />
    </div>
     </>
   )
