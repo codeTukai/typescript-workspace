@@ -4,6 +4,7 @@ import './App.css'
 import { Card } from './component/Card.tsx';
 import { CardList } from './component/CardList.tsx';
 import { Counter } from './component/Counter.tsx';
+import { OrderBook } from './component/OrderBook.tsx';
 
 import type { CardListType } from './types.ts';
 
@@ -29,6 +30,12 @@ function App() {
     <CardList  items={book}
 
     />
+   </div>
+   <div>
+    <OrderBook onSubmit={(order)=>{
+      console.log("order placed",order.name, order.books);
+      
+    }} />
    </div>
     </>
   )
